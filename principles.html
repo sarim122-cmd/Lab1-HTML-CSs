@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Interaction Models in HCI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Interaction Models in HCI</h1>
+
+    <p>
+        This page explains three core interaction models used in
+        Human–Computer Interaction: Norman’s Action Cycle, GOMS,
+        and the Keystroke-Level Model (KLM).
+    </p>
+
+      <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="model.html">Principles Of HCI</a></li>
+            <li><a href="principles.html">Interaction Models</a></li>
+            <li><a href="LabPracttices.html">Lab Practice</a></li>
+        </ul>
+    </nav>
+    
+
+    <h2>Norman’s Action Cycle (Chapter 3)</h2>
+
+    <p>
+        Norman’s Action Cycle describes interaction as a sequence of
+        cognitive stages that occur when a user attempts to achieve
+        a goal using a system.
+    </p>
+
+    <ol>
+        <li>Form goal</li>
+        <li>Form intention</li>
+        <li>Specify action</li>
+        <li>Execute action</li>
+        <li>Perceive system state</li>
+        <li>Interpret system state</li>
+        <li>Evaluate outcome</li>
+    </ol>
+
+    <p>The model highlights two key problems:</p>
+
+    <ul>
+        <li><strong>Gulf of Execution</strong>: Difficulty of performing actions</li>
+        <li><strong>Gulf of Evaluation</strong>: Difficulty of understanding feedback</li>
+    </ul>
+
+    <p>
+        <strong>Purpose:</strong> Norman’s model is descriptive. It explains
+        why users make mistakes and how interface feedback affects understanding.
+    </p>
+
+    
+    <h2>GOMS Model (Chapter 12, Page # 422–424)</h2>
+
+    <p>
+        GOMS stands for <strong>Goals, Operators, Methods, and Selection Rules</strong>.
+        I
+    </p>
+
+    <ul>
+        <li><strong>Goals:</strong> What the user wants to achieve</li>
+        <li><strong>Operators:</strong> Basic actions such as clicking or typing</li>
+        <li><strong>Methods:</strong>Different ways (sequences of operators) to achieve a goal. One goal can have multiple methods.</li>
+         <li><strong>Selection Rules</strong>Rules that decide which method to use in a given situation, based on the user, system state, or task.</li>
+        
+        </ul>
+         <p>It assumes error-free performance and focuses on expert users.
+            It can be used to predict user behavior, memory load, and task execution time.
+            GOMS is good for analyzing routine tasks, not learning or confusion.</p> 
+
+    <h2>Keystroke-Level Model (KLM)(Chapter 12)</h2>
+
+    <p><strong>Purpose:</strong> Predicts the execution time of simple tasks by expert users, ignoring errors, planning, or complex thinking.</p>
+
+    <p><strong>Scope:</strong> Short, unit tasks (usually &lt;20 seconds), like changing text font or using search-and-replace. Complex tasks must be broken into subtasks first.</p>
+
+    <h3>Task Phases</h3>
+    <ul>
+        <li><strong>Acquisition:</strong> User plans the task.</li>
+        <li><strong>Execution:</strong> User performs the task using the system — KLM predicts time for this phase only.</li>
+    </ul>
+
+    <h3>Operators</h3>
+    <p>KLM breaks actions into basic operators with standard times:</p>
+    <ul>
+        <li><span class="operator">K</span>  Keystroke</li>
+        <li><span class="operator">B</span>  Mouse button click</li>
+        <li><span class="operator">P</span>  Pointing with mouse</li>
+        <li><span class="operator">H</span>  Homing (switching hands)</li>
+        <li><span class="operator">D</span>  Drawing</li>
+        <li><span class="operator">M</span>  Mental preparation</li>
+        <li><span class="operator">R</span> System response</li>
+    </ul>
+
+    <p><strong>Execution Time:</strong> Total time is calculated by adding the times of all operators in the sequence of actions</p>
+
+ <table>
+        <caption>Comparison Summary (Dix et al., Ch. 12, pp. 441–442)</caption>
+        <thead>
+            <tr>
+                <th>Model</th>
+                <th>Type</th>
+                <th>Explains</th>
+                <th>Predicts</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Norman</td>
+                <td>Descriptive</td>
+                <td>Understanding, feedback, errors</td>
+                <td>Nothing quantitative</td>
+            </tr>
+            <tr>
+                <td>GOMS</td>
+                <td>Analytic</td>
+                <td>Task structure for experts</td>
+                <td>Relative efficiency</td>
+            </tr>
+            <tr>
+                <td>KLM</td>
+                <td>Predictive</td>
+                <td>Execution-level actions</td>
+                <td>Execution time</td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>HCI Practice – Accessibility & Interaction Models</title>
+    <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+
+<header>
+      <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="model.html">Principles Of HCI</a></li>
+            <li><a href="principles.html">Interaction Models</a></li>
+            <li><a href="LabPracttices.html">Lab Practice</a></li>
+        </ul>
+    </nav>
+    <h1>HCI Practice: HTML Structure, Accessibility, and Models</h1>
+</header>
+
+<main>
+
+    <!-- Part A -->
+    <section>
+        <h2>Part A: Find Mistakes (Identify & Fix)</h2>
+
+        <article>
+            <h3>1. Navigation link inside &lt;ul&gt; without &lt;li&gt;</h3>
+            <p><strong>Issue:</strong> Links must be wrapped inside list items when used in unordered lists.</p>
+
+            <pre>
+&lt;nav aria-label="Primary navigation"&gt;
+  &lt;ul&gt;
+    &lt;li&gt;&lt;a href="index.html"&gt;Home&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="models.html"&gt;Models&lt;/a&gt;&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/nav&gt;
+            </pre>
+        </article>
+
+        <article>
+            <h3>2. Multiple aria-current="page" values</h3>
+            <p><strong>Issue:</strong> Only one navigation link should be marked as the current page.</p>
+
+            <pre>
+&lt;nav aria-label="Primary navigation"&gt;
+  &lt;ul&gt;
+    &lt;li&gt;&lt;a href="index.html"&gt;Home&lt;/a&gt;&lt;/li&gt;
+    &lt;li&gt;&lt;a href="practice.html" aria-current="page"&gt;Practice&lt;/a&gt;&lt;/li&gt;
+  &lt;/ul&gt;
+&lt;/nav&gt;
+            </pre>
+        </article>
+
+        <article>
+            <h3>3. Label not associated with form control</h3>
+            <p><strong>Issue:</strong> The <code>for</code> attribute must match the input’s <code>id</code>.</p>
+
+            <pre>
+&lt;label for="message"&gt;Message&lt;/label&gt;
+&lt;textarea id="message" name="message"&gt;&lt;/textarea&gt;
+            </pre>
+        </article>
+
+        <article>
+            <h3>4. Skipped heading level</h3>
+            <p><strong>Issue:</strong> Heading levels must follow a logical order.</p>
+
+            <pre>
+&lt;h1&gt;Interaction Analysis&lt;/h1&gt;
+&lt;h2&gt;Norman vs GOMS&lt;/h2&gt;
+            </pre>
+        </article>
+
+        <article>
+            <h3>5. Table missing caption and headers</h3>
+            <p><strong>Issue:</strong> Tables need captions and header cells for accessibility.</p>
+
+            <pre>
+&lt;table&gt;
+  &lt;caption&gt;Models and their predictions&lt;/caption&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th scope="col"&gt;Model&lt;/th&gt;
+      &lt;th scope="col"&gt;Predicts&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;th scope="row"&gt;KLM&lt;/th&gt;
+      &lt;td&gt;Execution time&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+            </pre>
+        </article>
+    </section>
+
+    <!-- Part B -->
+    <section>
+        <h2>Part B: True / False</h2>
+        <ul>
+            <li><strong>True</strong> — Every link inside a &lt;ul&gt; must be inside an &lt;li&gt;.</li>
+            <li><strong>False</strong> — &lt;h1&gt; is not used just to make text larger.</li>
+            <li><strong>True</strong> — aria-current="page" should be used only on the active link.</li>
+            <li><strong>False</strong> — A form without labels is not accessible.</li>
+            <li><strong>True</strong> — KLM predicts execution time for expert, error-free users.</li>
+        </ul>
+    </section>
+
+    <!-- Part C -->
+    <section>
+        <h2>Part C: Short Answer</h2>
+
+        <h3>Semantic vs Generic Elements</h3>
+        <p>
+            Semantic elements such as <code>&lt;nav&gt;</code> and <code>&lt;main&gt;</code> clearly describe their role in a page,
+            improving structure and accessibility. Generic elements like <code>&lt;div&gt;</code> have no meaning and are
+            mainly used for layout or styling.
+        </p>
+
+        <h3>Why KLM does not model high-level planning</h3>
+        <p>
+            The Keystroke-Level Model focuses on low-level execution actions such as typing and pointing.
+            It assumes expert, error-free behavior and therefore does not account for learning,
+            interpretation, feedback, or planning.
+        </p>
+    </section>
+
+    <!-- Reference -->
+    <section>
+        <h2>Book Reference</h2>
+        <p>
+            Dix, A., Finlay, J., Abowd, G. D., &amp; Beale, R. <em>Human–Computer Interaction</em>.
+        </p>
+    </section>
+
+    <nav>
+        <a href="index.html">Back to Home</a>
+    </nav>
+
+</main>
+
+</body>
+</html>
